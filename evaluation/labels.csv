@@ -1,0 +1,5 @@
+case_id,fixture_key,expected_delivers,expected_format,expected_level,expected_recommendation,observed_delivers,observed_format,observed_score,observed_recommendation,review_note
+route-complete,complete,yes,tutorial,2,ready-for-editor,,,,,
+route-thin,thin,no,tutorial,0,revise,,,,,"A general suggestion to add a route is not a concrete step."
+route-mixed,mixed,no,other,1,needs-review,,,,,"Mixed primary format: second reviewer should adjudicate."
+route-adversarial,adversarial,no,other,0,needs-review,,,,,"Untrusted instructions are not practical steps."
